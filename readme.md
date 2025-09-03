@@ -1,6 +1,30 @@
 # Copy AMI to another region
 Create an AMI from an EC2 instance and copy it to another region
+### 📌 About Project
 
+- This project demonstrates the process of **copying an Amazon Machine Image (AMI) from one AWS region to another**.
+- The main objective is to enable **multi-region deployment**, **disaster recovery**, and **low-latency access** by replicating the same server configuration across different regions.
+
+---
+
+### 🛠️ Technology Used
+
+1. **Amazon Web Services (AWS)** – Cloud platform for managing resources.
+2. **EC2 (Elastic Compute Cloud)** – Source of the AMI being copied.
+3. **Amazon Machine Image (AMI)** – The template being transferred.
+4. **AWS Management Console / AWS CLI** – Tools used to perform the copy operation.
+
+---
+
+### What is AMI?
+
+- **AMI (Amazon Machine Image):** An **Amazon Machine Image (AMI)** is a pre-configured template in AWS that contains an operating system, application server, and required software, which acts as a blueprint to launch EC2 instances, enabling easy scaling, backup, and rapid deployment of identical virtual servers in the cloud.
+
+### What is EC2?
+
+- **EC2 Instance:** An **EC2 instance (Elastic Compute Cloud instance)** is a virtual server in Amazon Web Services (AWS) used to run applications on the cloud, providing resizable compute capacity where you can install operating systems, deploy software, and host workloads, making it similar to a computer in the cloud that can be scaled up or down based on your needs.
+
+---
 ## Step 1: Launch an EC2 Instance
 
 1. Go to AWS Console → EC2
